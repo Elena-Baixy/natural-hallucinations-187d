@@ -1,0 +1,36 @@
+idea:
+  title: Natural Hallucinations
+  domain: nlp
+  hypothesis: 'Certain hallucinations produced by large language models (LLMs) are
+    difficult for the models to recognize, even when all relevant information is present.
+    This may be because hallucinations often involve extra information, while contradictory
+    in-context information is common and does not necessarily signal to the model
+    that it is hallucinating. The research will investigate the robustness and transferability
+    of these "natural hallucinations," whether training on them leads to stronger
+    memorization, and if hallucinations found in older models can predict those in
+    newer models.
+
+    '
+  background:
+    description: 'LLMs still hallucinate quite a bit. My bet is, one of the reasons
+      for this is that there are hallucinations that are difficult for LLMs to recognize,
+      even when they have all the information needed. One of the reasons for this
+      may be that hallucinations are usually about something extra an LLM sees, but
+      contradictory in-context information is normal to see, so doesn''t necessarily
+      allow the model to know its hallucinating.
+
+      Can we see how robust certain hallucinations are to include information/the
+      question asked? Do these hallucinations transfer? If models are trained on these
+      Natural Hallucinations, are these beliefs remembered more easily? If we find
+      them for older models, do they predict hallucinations in later models?
+
+      '
+  metadata:
+    author: Ari Holtzman
+    source: IdeaHub
+    source_url: https://hypogenic.ai/ideahub/idea/1XZ25LcC8dRDHMNI1UMB
+    idea_id: natural_hallucinations_20260311_191358_6333f0c5
+    created_at: '2026-03-11T19:13:58.990085'
+    status: submitted
+    github_repo_name: natural-hallucinations-187d
+    github_repo_url: https://github.com/Elena-Baixy/natural-hallucinations-187d
